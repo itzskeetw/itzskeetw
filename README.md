@@ -13,4 +13,6 @@
 ${{\color{#e3e3e3}\texttt{ray}}}$ ${{\color{#ffffff}\texttt{itzskeet kinnie}}}$<br>
 ${{\color{#ffffff}\texttt{𝟙𝟚.𝟚𝟝.𝟚𝟞}}}$ ${{\color{#adadad}\texttt{ronnie 🤍}}}$ 
 
+  [![Hits](https://hits.sh/github.com/itzskeetw.svg?style=for-the-badge&label=NYA&color=000000&labelColor=000000&logo=4chan)](https://hits.sh/github.com/itzskeetw/)
+
 <p align="center" dir="auto"> 
